@@ -1,0 +1,18 @@
+﻿Keyword not supported: 'DataSource'.
+At E:\FitClub-Portable\Scripts\Start.ps1:57 char:5
++     $builder.DataSource = "(localdb)\$instance"
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (:) [], ArgumentException
+    + FullyQualifiedErrorId : System.ArgumentException
+ 
+
+Exception calling "Open" with "0" argument(s): "A connection was successfully established with the server, but then an 
+error occurred during the pre-login handshake. (provider: Named Pipes Provider, error: 0 - No process is on the other e
+nd of the pipe.)"
+At E:\FitClub-Portable\Scripts\Start.ps1:65 char:5
++     $connection.Open()
++     ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : SqlException
+ 
+

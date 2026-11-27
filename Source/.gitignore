@@ -1,0 +1,9 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+connection.local.json
+.env
+artifacts/
+*.zip

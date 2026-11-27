@@ -1,0 +1,14 @@
+﻿FitClub — спортивный клуб.
+Основной сценарий: проверка абонемента и запись на занятие.
+Автор: Мингазов Александр, РПО, 3 курс.
+
+Реестр:
+https://docs.google.com/spreadsheets/d/1LHhvCY5yxkGQOmMtVfNXwCSNimq8KwjPcTWvB9VHBTo/edit?gid=1701461581#gid=1701461581
+
+Папка материалов:
+https://drive.google.com/drive/folders/1d_HcUSoN9kxG5DAMmuVyr2PSUGSLfOah
+
+Документ:
+https://docs.google.com/document/d/1HS1WklRzRJZWdGfRGXMJ_gCYoCVpDZf4/edit
+
+Ссылки сохранены из задания пользователя; онлайн-таблицы и документы не изменялись.

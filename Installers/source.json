@@ -1,0 +1,10 @@
+{
+  "fileName": "SqlLocalDB.msi",
+  "sha256": "0891bf47652d88f06d76a339a5db37ddc9c801d1e973e14b3b551609f1cfa4cb",
+  "size": 68460544,
+  "url": "https://download.visualstudio.microsoft.com/download/pr/4c26ccd0-4528-45dc-aa5c-72c557a58703/0891bf47652d88f06d76a339a5db37ddc9c801d1e973e14b3b551609f1cfa4cb/SqlLocalDB.msi",
+  "signer": {
+    "$id": "1",
+    "subjectName": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+  }
+}

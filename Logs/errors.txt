@@ -1,0 +1,8 @@
+﻿Переносной FitClub уже открыт. Используйте существующее окно.
+D:\FitClub-Portable\Scripts\Start.ps1:43 знак:24
++ ... utexHeld) { throw 'Переносной FitClub уже открыт. Используйте существ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Переносной FitC...ествующее окно.:String) [], RuntimeException
+    + FullyQualifiedErrorId : Переносной FitClub уже открыт. Используйте существующее окно.
+ 
+
